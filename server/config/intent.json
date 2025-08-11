@@ -1,0 +1,39 @@
+{
+  "intents": [
+    {
+      "name": "greet",
+      "examples": ["hello", "hi", "hey", "good morning", "good evening"],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What can I do for you?"
+      ]
+    },
+    {
+      "name": "ask_weather",
+      "examples": [
+        "what's the weather like?",
+        "tell me the weather",
+        "is it raining today?",
+        "weather forecast"
+      ],
+      "responses": [
+        "I can check the weather for you. Which city?",
+        "Please tell me your location for the weather update."
+      ]
+    },
+    {
+      "name": "ask_time",
+      "examples": [
+        "what time is it?",
+        "current time",
+        "can you tell me the time?"
+      ],
+      "responses": ["The current time is {time}.", "It's {time} right now."]
+    },
+    {
+      "name": "goodbye",
+      "examples": ["bye", "goodbye", "see you later", "talk to you soon"],
+      "responses": ["Goodbye! Have a great day!", "See you next time!"]
+    }
+  ]
+}
